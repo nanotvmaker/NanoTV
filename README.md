@@ -14,13 +14,31 @@
   </a>
 </p>
 
-**nanoTV** is a feature-rich, high-performance media player for **Mac, Apple TV, iPhone, and iPad**. Live TV, your own library and movies & series in one place with **Emby** and **Xtream VOD**, **split-screen live TV**, **catch-up TV**, **4K Blu-ray ISO** playback, **Dolby Vision**, **surround sound output** on Apple TV, **spatial audio with head tracking** on headphones, an AI assistant that finds channels and takes action, cross-subscription channel tags, program reminders, AI real-time subtitles in English, Chinese and Japanese, multi-engine translation, 50p deinterlacing for live sports, and 4K/8K hardware-accelerated playback.
+**nanoTV** is a feature-rich, high-performance media player for **Mac, Apple TV, iPhone, and iPad**. Live TV, your own library and movies & series in one place with **Emby** and **Xtream VOD**, **split-screen live TV**, **catch-up TV**, **4K Blu-ray ISO** playback, **Dolby Vision**, **surround sound output** on Apple TV, **spatial audio with head tracking** on headphones, a **full-screen home** on Apple TV, **gesture control for VOD** on iPhone and iPad, cross-subscription channel tags, program reminders, real-time subtitles in English, Chinese and Japanese, multi-engine translation, 50p deinterlacing for live sports, and 4K/8K hardware-accelerated playback.
 
 🌐 **Website**: [nanotv.app](https://nanotv.app)
 
 ---
 
 ## ✨ Features
+
+### 📺 Full-Screen Home *(Apple TV)*
+
+- **Full screen**: The whole screen shows the channel — press **Watch Now** to play, or swipe down for Continue Watching, favorites, tags and VOD while the picture stays softly in the background.
+- **Sidebar & guide**: A system sidebar switches between Live, Guide and VOD; the full-screen guide switches subscription or group from its top-left corner.
+- **Channel switching**: Swipe up / down to change channel (off by default), with an option to reverse the arrow keys.
+
+### 👆 VOD Gestures *(iPhone, iPad)*
+
+- **Double-tap to skip**: Right side +10 s, left side −10 s; keep tapping to add up.
+- **Swipe to scrub**: See the target time as you swipe, lift to jump, slide back to cancel.
+- **Hold for 2×**: Press and hold for 2× speed; pick 1×–2× speed and jump to the previous / next episode from the controls.
+
+### ▶️ Faster Start & All-New Player
+
+- **Faster start**: Shorter start-up delay, much faster app launch and **AV1** decoding, with clear connecting, buffering and retry status.
+- **New player**: A redesigned info bar and controls cover less of the picture and flag **4K, HDR and Dolby Vision** at a glance.
+- **Refreshed Mac home** *(macOS)*: A spacious program picture with a soft glow, hover previews and keyboard navigation.
 
 ### 🏠 All-New Home *(iPhone, iPad)*
 
@@ -49,17 +67,7 @@ Live TV, movies and series on one platform. Enable it in *Settings → VOD*.
 - **Filter & search**: Filter by genre, year, country/region and language; search by title, director or cast.
 - **Sync everywhere**: Watch progress, favorites and tags sync across Mac, iPhone, iPad and Apple TV via iCloud, with Trakt watch-history sync.
 - **Offline viewing**: Download movies and episodes and watch without a network.
-- **Subtitles**: Search OpenSubtitles, SubDL and SubSource, load local files, or use AI transcription and translation.
-
-### ✨ AI Assistant
-
-Not just answers — the assistant carries out the action.
-
-- **Find and play**: Search channels, start or stop playback, query the EPG for a match or a program, and create program reminders.
-- **Manage subscriptions**: Add, edit, refresh or delete **M3U / Xtream Codes / Stalker Portal** subscriptions, quick-play a network stream and save it as a subscription.
-- **Organize**: Manage favorites, recently played and channel tags; adapts to your habits through personalized memory.
-- **Answers nanoTV questions**: subscriptions, AI subtitles, playback settings and Pro purchases.
-- **Providers**: **Google Gemini**, **NVIDIA** (free tier), **Cloudflare** (free tier) and more, with a model connection test. Enable it in *Settings → Assistant*.
+- **Subtitles**: Search OpenSubtitles, SubDL and SubSource, load local files, or use real-time transcription and translation.
 
 ### 🏷 Channel Tags
 
@@ -70,14 +78,14 @@ Your categories, your rules — subscription groups no longer decide how you bro
 - **Colors & symbols**: 14 system colors plus “keep original”, 29 built-in symbols and official badges for the top five football leagues.
 - **Order & sync**: Drag to reorder (move up/down on tvOS), rename or restyle anytime, synced across your devices through iCloud.
 
-### 🎯 AI Subtitles & Translation
-- **AI Real-time Subtitles**: Live transcription for **English, Chinese (Mandarin) and Japanese**, with real-time translation into your language. Subtitle size adapts to the player window, with a frosted-glass or feathered background for clean, readable text.
-- **Subtitle Transcript** *(iPhone, iPad, Apple TV)*: AI subtitles become a timed transcript you can read back, with the original and translation side by side.
+### 🎯 Real-time Subtitles & Translation
+- **Real-time Subtitles**: Live transcription for **English, Chinese (Mandarin) and Japanese**, with real-time translation into your language. Subtitle size adapts to the player window, with a frosted-glass or feathered background for clean, readable text.
+- **Subtitle Transcript** *(iPhone, iPad, Apple TV)*: Real-time subtitles become a timed transcript you can read back, with the original and translation side by side.
 - **ASS Styled Subtitles**: ASS subtitles keep their styling and effects.
-- **Multi-engine Translation**: Choose the engine that fits you — **Apple on-device translation** (macOS and iOS), **DeepL**, **large language models (LLM)**, **Google**, **Microsoft**, or your own self-hosted API.
+- **Multi-engine Translation**: Choose the engine that fits you — **Apple on-device translation** (macOS and iOS), **DeepL**, **Google**, **Microsoft**, **Tencent**, **Baidu**, or your own self-hosted API.
 
 ### 🎞 Playback Engine
-- **Catch-up & Playback Speed**: Catch-up (Catchup) for live channels, and playback speed control for on-demand content.
+- **Catch-up & Playback Speed**: Catch-up (Catchup) for live channels, multicast sources included, and playback speed control for on-demand content.
 - **Blu-ray & DVD ISO**: Play 4K Blu-ray and DVD ISO images over WebDAV or Emby, with the disc's navigation menu.
 - **Dolby Vision**: Profile 5, 8.1 and 8.4 in MKV / MP4 / HLS on all three platforms, on supported devices and displays; Apple TV switches your TV into Dolby Vision mode automatically. Dual-layer Profile 7 plays as HDR10.
 - **50p Deinterlacing**: YADIF 2x turns 1080i 25fps into smooth 50p — built for sports and live news, with sharper single-frame display for 1080i interlaced video.
@@ -92,19 +100,19 @@ Your categories, your rules — subscription groups no longer decide how you bro
 - **Volume Normalization**: Evens out loudness between channels and programs.
 
 ### 📺 Sources & Guide
-- **Multi-format Subscriptions**: **M3U**, **Xtream Codes**, **Stalker Portal** and **TVHeadend**. Paste one or more plain URLs with **Text Import**, auto-refresh subscriptions at launch, and keep Xtream Codes groups in a sensible order.
+- **Multi-format Subscriptions**: **M3U**, **Xtream Codes**, **Stalker Portal** and **TVHeadend**. Paste one or more plain URLs with **Text Import**, auto-refresh subscriptions at launch, and sort groups by hand. Xtream and Stalker subscriptions show their expiry date, and E2 subscriptions are available as an experimental option.
 - **Global Search**: Search channels and EPG programs across every subscription at once. Wrap a term in double quotes `""` for an exact match, and pick up where you left off with search history.
 - **Electronic Program Guide (EPG)**: Zoom the guide grid in and out, browse posters and program categories, and refresh the EPG together with your subscriptions. EPG translation detects the source language and translates into the language you choose.
 - **Subscription Sharing & Import**: Turn an M3U, Xtream Codes or Stalker Portal subscription into a QR code to share, and scan it on iPhone, iPad or Mac to add it in one step. nanoTV subscriptions can also be imported straight from Telegram, and the subscription name is optional.
-- **Program Reminders**: Turn notifications on in *Settings → Program Guide*, then long-press a program that hasn't started yet in the guide to set a reminder — or just ask the AI assistant.
-- **Remote Management & Network**: Add subscriptions from a computer or phone — including Xtream Codes, Stalker Portal and TVHeadend via QR code. SOCKS5 and HTTP proxies plus per-subscription User-Agent keep hard-to-reach sources playable.
+- **Program Reminders**: Turn notifications on in *Settings → Program Guide*, then long-press a program that hasn't started yet in the guide to set a reminder.
+- **Remote Management & Network**: Add subscriptions from a computer or phone — including Xtream Codes, Stalker Portal and TVHeadend via QR code. SOCKS5 and HTTP proxies (and the system proxy on macOS) plus per-subscription User-Agent keep hard-to-reach sources playable.
 
 ### 🖥 Experience
 - **iPhone Duo**: Playback continues as you close, open or half-fold, with table and book layouts that avoid the crease.
 - **Sleep Timer** *(iOS)*: Stop playback after 15, 30, 60 or 90 minutes, or when the episode ends.
 - **Immersive Channel Preview** *(Apple TV)*: The home screen hero plays the current channel live, and the TV Guide previews any channel your cursor rests on. Muted by default; sound returns when you go full screen.
 - **Favorites & History**: Start from a favorite and channel switching stays inside your favorites; recent channels are one swipe away. Sort favorite channels, movies and series, and each channel remembers its subtitle and translation settings.
-- **Multi-window Playback** *(macOS)*: Watch several streams at once — sound follows the active window, and AI subtitles can run in several windows.
+- **Multi-window Playback** *(macOS)*: Watch several streams at once — sound follows the active window, and live subtitles can run in several windows.
 - **Quick Play**: Paste a link and play it right away (<kbd>⌘N</kbd> on macOS), or submit a URL by QR code on Apple TV. Any quick-play entry can be saved as a subscription, and external subtitle files can be loaded.
 - **iCloud Sync**: Keep subscriptions, favorites, channel tags and VOD watch progress in sync across Mac, iPhone, iPad and Apple TV, with a sync log that keeps the last 7 days.
 - **Adaptive Layout & Multi-language UI**: Adaptive grids with a custom number of channel cards per row. Available in English, Simplified and Traditional Chinese, Japanese, Korean, French, Russian, Vietnamese, Arabic and more.
@@ -115,20 +123,87 @@ Your categories, your rules — subscription groups no longer decide how you bro
 
 | Platform | Version | Link |
 |----------|---------|------|
-| **macOS** (Stable) | 1.3.27 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
-| **iOS / iPadOS** (Stable) | 1.2.49 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
-| **tvOS** (Stable) | 1.2.49 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **macOS** (Stable) | 1.3.30 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **iOS / iPadOS** (Stable) | 1.2.51 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **tvOS** (Stable) | 1.2.51 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
 | **TestFlight** (Beta) | — | Temporarily unavailable |
 
 ---
 
 ## 📝 Release Notes
 
-### Latest Release: iOS v1.2.49 · tvOS v1.2.49
+### Latest Release: iOS v1.2.51 · tvOS v1.2.51 · macOS v1.3.30
 
 <p align="center">
-  <img src="images/new-home-poster-en.jpg" alt="nanoTV new release — the all-new iOS home screen on iPhone" width="800">
+  <img src="images/release-1129-poster-en.jpg" alt="nanoTV new release — big screens deserve full screen, the full-screen Apple TV home" width="360">
 </p>
+
+#### 🚀 Big Screens Deserve Full Screen
+
+Full-screen immersion on the big screen, smooth control at your fingertips — nanoTV opens in a flash on all three platforms.
+
+#### 📺 Apple TV: Big Screens Deserve Full Screen
+
+- 🖼 **Full-screen home**: The whole screen shows the channel — press **Watch Now** to start playing. Swipe down to browse Continue Watching, favorites, tags and VOD while the picture stays softly in the background.
+- 🧭 **System sidebar**: Switch between Live, Guide, VOD and the other main sections at any time.
+- 📋 **Full-screen guide**: The current subscription or group appears in the top-left corner — click it to switch source. In the program area, press back once to return to the channel list, and again to go home.
+- 🗂 **Redesigned subscriptions**: A new subscription overview shows the status of every subscription at a glance.
+- 🎛 **Custom channel switching**: Swipe up / down to change channel (off by default to avoid accidental switches), and optionally reverse the arrow keys so pressing up goes to the next channel (*Settings → Playback → Controls*).
+
+#### 📱 iOS: Gesture Control for Full-Screen VOD
+
+In full-screen Xtream / Emby VOD playback you can now control playback with gestures:
+
+- ⏩ **Double-tap to skip**: Double-tap the right side to jump forward 10 seconds, the left side to jump back 10 seconds. Keep tapping to add up (three taps jump 30 seconds).
+- ↔️ **Swipe to scrub**: Swipe left or right to see the target time, then lift your finger to jump. Slide back to where you started and lift to cancel.
+- 🐇 **Hold for 2×**: Press and hold the picture to play at 2× speed; let go to return to normal speed.
+- ⏭ **Speed & episodes**: Pick 1× to 2× speed to the right of the progress bar; when watching a series, previous / next episode buttons sit on either side of the play button.
+
+> 💡 Tap the middle of the picture to show or hide the controls, and swipe right from the left edge to exit playback. Gestures pause while a panel is open or the screen is locked. Full reference: *Settings → Control Guide*.
+
+#### 🌐 Across All Platforms
+
+- 📡 **Multicast catch-up** — rewatch programs from multicast sources.
+- ↕️ **Manual group sorting** — reorder groups in group management; *All Channels* only shows channels from groups that aren't hidden.
+- 🧪 **E2 subscriptions** — off by default; turn them on in *Settings → Experimental*.
+- 🌐 **System proxy** *(macOS)* — playback uses the system proxy by default; toggle it in *Settings → Network*.
+
+#### ⚡ Performance
+
+- 🚀 Much faster launch on all three platforms; tvOS gets a new launch screen and lets you browse as soon as the home screen is ready.
+- 📶 Better HLS live buffering when the stream falls behind — no more slideshow-style stutter.
+
+#### 🛠 Fixes
+
+- **All platforms**: some PPV channels failing to play; some favorite channels showing twice.
+- **tvOS**: frozen picture on some multicast sources; audio continuing in the background after leaving playback; display mode issues in the subscription list and tag pages.
+- **iOS**: the background page flashing after leaving VOD playback.
+
+---
+
+### iOS v1.2.50 · tvOS v1.2.50 · macOS v1.3.29 — The Show Starts Sooner
+
+<p align="center">
+  <img src="images/release-1115-poster-en.jpg" alt="nanoTV — the show starts sooner, a better experience in every detail" width="360">
+</p>
+
+#### 🚀 The Show Starts Sooner
+
+A better experience in every detail.
+
+- ▶️ **Faster playback, less waiting** — shorter start-up delay and new **AV1** decoding. While a stream loads, you can clearly see whether it is connecting, buffering or retrying.
+- 🎬 **All-new player** — a redesigned channel info bar and controls cover less of the picture, show program and progress at a glance, and flag **4K, HDR and Dolby Vision**.
+- 🖥 **Refreshed Mac home** — a spacious program picture with a soft glow, with Continue Watching, favorites and tags clearly laid out. Hover to preview and navigate with the keyboard.
+- 🎨 **Light appearance & logos** — channel logos look right in light and dark appearance, SVG logos display better, and the iOS program guide is cleaner.
+- 📋 **Timelier program guide** — improved automatic EPG updates, so an expired guide is refreshed sooner.
+- 📅 **Subscription expiry dates** — the Xtream and Stalker subscription list now shows when each subscription expires.
+
+---
+
+<details>
+<summary>📋 Previous Releases</summary>
+
+### iOS v1.2.49 · tvOS v1.2.49 — All-New Home
 
 #### 🚀 Breathtaking, Far Beyond the Screen
 
@@ -167,10 +242,10 @@ Turn it on in *Settings → Playback → Sound*. It replaces the Dolby Audio Out
 
 #### 📝 Subtitle Transcript *(iOS, tvOS)*
 
-- 📖 AI subtitles become a timed transcript you can read back, with the original and translation side by side.
+- 📖 Real-time subtitles become a timed transcript you can read back, with the original and translation side by side.
 - 🧠 Whole sentences are re-recognized for more coherent line breaks and translation.
 - 📱 **iPhone / iPad**: Bilingual, original-only or translation-only view, with copy and export.
-- 📺 **Apple TV**: Turn it on under AI real-time subtitles; swipe right on the remote to read back.
+- 📺 **Apple TV**: Turn it on under Live Caption; swipe right on the remote to read back.
 
 #### 🛠 Improvements & Fixes
 
@@ -184,10 +259,6 @@ Turn it on in *Settings → Playback → Sound*. It replaces the Dolby Audio Out
 ---
 
 ### macOS v1.3.27 · iOS v1.2.48 · tvOS v1.2.48 — Emby Media Library
-
-<p align="center">
-  <img src="images/emby-poster-en.jpg" alt="nanoTV new release — Emby media library, catch-up TV and spatial audio" width="800">
-</p>
 
 #### 🚀 From Live TV to Your Own Library
 
@@ -228,9 +299,6 @@ Crafted with care, so every update gets closer to how you watch. This release br
 
 ---
 
-<details>
-<summary>📋 Previous Releases</summary>
-
 ### macOS v1.3.26 · iOS v1.2.47 · tvOS v1.2.47 — Dolby Vision
 
 #### 🎬 Dolby Vision — Even More Brilliant Pictures
@@ -259,13 +327,13 @@ Xtream VOD brings live TV, movies and series together on one platform — one co
 - ⏯ **Resume playback** — progress for movies and episodes is remembered and synced across all three platforms via iCloud.
 - 🔄 **Trakt** — sync your watch history with Trakt.
 - 📥 **Offline** — download movies and episodes and watch them without a network.
-- 💬 **Subtitles** — search online (OpenSubtitles, SubDL, SubSource), load local subtitle files, or use AI transcription and translation.
+- 💬 **Subtitles** — search online (OpenSubtitles, SubDL, SubSource), load local subtitle files, or use real-time transcription and translation.
 - 🔎 **Filter & search** — filter by genre, year, country/region and language; search by title, director or cast, plus global search.
 - ⭐ **Favorites & tags** — favorite and tag movies and series, synced via iCloud.
 
 #### Other new features and improvements
 
-- 🪟 **Multi-window playback** *(macOS)* — turn on *Settings → Playback → Always play in a new window*. Sound follows the active window, and AI subtitles can run in several windows at once.
+- 🪟 **Multi-window playback** *(macOS)* — turn on *Settings → Playback → Always play in a new window*. Sound follows the active window, and live subtitles can run in several windows at once.
 - ↕️ **Sort favorites** — for both live channels and movies & series.
 - 🌐 **EPG translation** — detects the guide's source language automatically, and lets you set the target language.
 - 🎞 **Frame-rate display** *(macOS, iOS)* — a more accurate readout for 60 fps and 25 fps playback.
@@ -273,28 +341,25 @@ Xtream VOD brings live TV, movies and series together on one platform — one co
 - 🛠 **Fixes** — tvOS search history display, channel playback from the global search page on tvOS 27, and a keyboard display issue on iOS.
 
 ### macOS v1.3.21
-- ✨ **AI Assistant** — search and play channels, query the EPG, set reminders and manage subscriptions, favorites and tags. Enable it in *Settings → Assistant*.
 - 🏷 **Channel Tags** — cross-subscription tags with 14 colors, 29 symbols and league badges, drag-to-reorder and iCloud sync.
 - 🔗 **QR Sharing & Reminders** — share M3U / Xtream / Stalker subscriptions as a QR code, import from Telegram, and set program reminders from the guide.
 - 🎞 **Playback & Compatibility** — fixes for PPV and other special sources, frame-rate info in the playback bar, better M3U parsing, more extended group formats and embedded User-Agent support.
-- 💬 **AI Subtitles** — fixed subtitle timing drift on some channels.
+- 💬 **Real-time Subtitles** — fixed subtitle timing drift on some channels.
 
 ### iOS v1.2.43 (iPhone & iPad)
-- ✨ **AI Assistant** — find a channel and play it, look up programs, create reminders and manage your subscriptions by asking. Enable it in *Settings → Assistant*.
 - 🏷 **Channel Tags** — build your own categories across subscriptions, synced to Mac and Apple TV via iCloud.
 - 📷 **Scan to Subscribe** — scan a shared QR code to add a subscription, import from Telegram, and leave the subscription name blank if you like.
 - 📂 **Open in Files** — long-press a media file in the **Files** app and play it straight in nanoTV.
 - ⏰ **Program Reminders** — long-press a program that hasn't started in the guide, plus improved M3U parsing and embedded User-Agent support.
 
 ### tvOS v1.2.44 (Apple TV)
-- ✨ **AI Assistant** — ask for a channel, a match or a reminder right from the big screen. Enable it in *Settings → Assistant*.
 - 🏷 **Channel Tags** — the same tags as on Mac and iPhone, reordered with move up / move down on tvOS.
 - 🕹 **Smoother Guide Navigation** — a better scrolling feel in the guide's channel list, and scrolling past the last channel wraps back to the first.
-- 💬 **Subtitles & Formats** — fixed AI subtitle timing on some channels, with better M3U parsing, more extended group formats and embedded User-Agent support.
+- 💬 **Subtitles & Formats** — fixed live subtitle timing on some channels, with better M3U parsing, more extended group formats and embedded User-Agent support.
 - ⏰ **Program Reminders** — add reminders for programs that haven't started yet from the guide.
 
 ### macOS v1.3.20
-- 🗣 **Chinese & Japanese AI Subtitles** — live transcription for Mandarin and Japanese, plus Japanese translation and larger, window-adaptive subtitle sizes.
+- 🗣 **Chinese & Japanese Real-time Subtitles** — live transcription for Mandarin and Japanese, plus Japanese translation and larger, window-adaptive subtitle sizes.
 - 🔎 **Zoomable Program Guide** — zoom the EPG grid in and out, with a smarter program-matching algorithm; the guide poster area adapts its height to the window.
 - 🎨 **Better Picture & Sound** — refined SDR color rendering, AV3A audio decoding, improved M3U8 parsing and fixes for A/V clock drift on certain sources.
 - ⚡ **Quick Play & Home** — name your quick-play channels, and see what's on now right on favorite channel cards.
@@ -307,7 +372,7 @@ Xtream VOD brings live TV, movies and series together on one platform — one co
 - 📡 **AirPlay & Layout** — more reliable AirPlay playback, adaptive search grids and custom card columns.
 
 ### tvOS v1.2.43
-- 🗣 **Chinese & Japanese AI Subtitles** — live transcription for Mandarin, plus Japanese transcription and translation.
+- 🗣 **Chinese & Japanese Real-time Subtitles** — live transcription for Mandarin, plus Japanese transcription and translation.
 - 🔊 **Dolby Audio Output** *(experimental)* — plus AV3A decoding and fixes for A/V clock drift on certain sources.
 - 🎨 **SDR Color Rendering** — more natural color and picture for SDR content, with improved M3U8 parsing.
 - 📋 **EPG Improvements** — better program matching, no more blank guide entries, and EPG can refresh together with subscriptions.
@@ -331,18 +396,18 @@ Xtream VOD brings live TV, movies and series together on one platform — one co
 - 🔄 **Xtream Codes Group Order** — refresh an existing subscription once to apply the improved group sorting.
 
 ### macOS v1.3.18
-- 🌐 **DeepL & LLM Translation** — configure them in *Settings → Subtitles & Translation*.
+- 🌐 **DeepL Translation** — configure it in *Settings → Subtitles & Translation*.
 - ⏩ **VOD Progress Bar** — scrub, fast-forward and rewind on-demand programs.
 - 🎛 **Adaptive Grids** — set how many channel cards appear per row in subscription and favorites lists.
 - 📥 **Text Import** — paste one or more plain URLs to add subscriptions in one step.
 
 ### tvOS v1.2.41
-- 🌐 **DeepL & LLM Translation** — plus improved TTML subtitle parsing and display.
+- 🌐 **DeepL Translation** — plus improved TTML subtitle parsing and display.
 - 📱 **QR Code Remote Add** — scan to submit a playback URL, or add XC, Stalker Portal and TVHeadend subscriptions.
 - ▶️ **Single-Click Play** — channels in the guide now play on a single click, with live program info in the top bar.
 
 ### iOS v1.2.40
-- 🌐 **DeepL & LLM Translation** — configure them in *Settings → Subtitles & Translation*.
+- 🌐 **DeepL Translation** — configure it in *Settings → Subtitles & Translation*.
 - ⚡ **Quick Play** — a new entry at the top of the home screen and in Settings, plus a VOD progress bar.
 - 📥 **Text Import** — paste one or more plain URLs to add subscriptions in one step.
 
@@ -392,7 +457,7 @@ Xtream VOD brings live TV, movies and series together on one platform — one co
 
 ## 📖 Guides & FAQ
 
-- [**macOS Help Document**](macOS_help.md) — quick start, AI subtitles, playback settings and keyboard shortcuts.
+- [**macOS Help Document**](macOS_help.md) — quick start, real-time subtitles, playback settings and keyboard shortcuts.
 - [**FAQ**](FAQ.md) — real-time subtitles, translation engines, deinterlacing, buffering, EPG and more.
 - [**Platform Guide (macOS / iOS / tvOS)**](https://nanotv.app/support.html) — full control and operation guide for every platform.
 

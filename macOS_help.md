@@ -1,6 +1,6 @@
 # nanoTV macOS Help
 
-Welcome to nanoTV for macOS. This guide covers everything from adding your first subscription to AI subtitles, playback quality and keyboard shortcuts.
+Welcome to nanoTV for macOS. This guide covers everything from adding your first subscription to real-time subtitles, playback quality and keyboard shortcuts.
 
 > 🇨🇳 [简体中文版](macOS_help.zh-CN.md) · 📱 iOS and tvOS guides: [nanotv.app/support.html](https://nanotv.app/support.html)
 
@@ -15,12 +15,21 @@ Welcome to nanoTV for macOS. This guide covers everything from adding your first
 
 ---
 
-## 🤖 AI & Subtitle Features
+## 🖥 Home & Player
+
+- **Home**: A spacious program picture with a soft glow, with Continue Watching, favorites and tags clearly laid out. Hover over a card to preview it, and use the keyboard to move around, pick and play.
+- **Player**: A redesigned channel info bar and controls cover less of the picture, show program and progress at a glance, and flag 4K, HDR and Dolby Vision.
+- **Faster start**: Shorter start-up delay, faster app launch and AV1 decoding. While a stream loads, nanoTV shows whether it is connecting, buffering or retrying.
+- **Channel logos**: Logos look right in both light and dark appearance, with better SVG logo support.
+
+---
+
+## 💬 Subtitles & Translation
 
 - **Initialize the model**: Go to **Settings → Subtitles** and click **Initialize Model**. The first run takes about 1–2 minutes for loading and GPU compilation.
 - **Enable real-time subtitles**: Toggle **Start Real-time Subtitles** after initialization. During playback, press <kbd>⌃T</kbd> or click the subtitle button at the bottom of the screen.
 - **Languages**: Live transcription supports **English**, **Chinese (Mandarin)** and **Japanese**.
-- **Translation service**: Choose **Apple on-device translation**, **DeepL**, **large language models (LLM)**, **Google** or **Microsoft** in **Settings → Subtitles & Translation**. A free public service and self-hosted APIs are also supported — see the [FAQ](FAQ.md).
+- **Translation service**: Choose **Apple on-device translation**, **DeepL**, **Google**, **Microsoft**, **Tencent** or **Baidu** in **Settings → Subtitles & Translation**. A free public service and self-hosted APIs are also supported — see the [FAQ](FAQ.md).
 - **Subtitle look**: Pick a frosted-glass or feathered (dark cloud) background, and let the font size adapt automatically to the player window — helpful on large 4K displays.
 - **EPG auto-translation**: Enable **EPG Translation** in **Settings → EPG** to auto-translate English program guides to Chinese.
 
@@ -51,6 +60,10 @@ Welcome to nanoTV for macOS. This guide covers everything from adding your first
 - **Xtream Codes**: XC sources are detected and filled in automatically. Refresh an existing XC subscription once to apply the improved group ordering.
 - **Card columns**: Subscription, favorites and search views use adaptive grids — set how many channel cards appear per row to suit your window size.
 - **Proxy & User-Agent**: SOCKS5 and HTTP proxies live in **Settings → Network**; User-Agent can be set per subscription.
+- **System proxy**: When no app proxy is set, playback uses the macOS system proxy by default. Toggle **Use System Proxy** in **Settings → Network**.
+- **Group order**: Sort groups by hand in group management. **All Channels** only shows channels from groups that aren't hidden.
+- **Expiry dates**: The subscription list shows when Xtream and Stalker subscriptions expire.
+- **E2 subscriptions**: Off by default — turn them on in **Settings → Experimental**.
 
 ---
 

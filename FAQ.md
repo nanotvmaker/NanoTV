@@ -25,9 +25,9 @@ Answers to common questions about nanoTV features.
   - [Why do some channels have no guide data?](#epg-missing)
   - [How do program reminders work?](#epg-reminders)
 - **💬 Subtitles & Translation**
-  - [How do I turn on live transcription (AI subtitles)?](#transcription)
+  - [How do I turn on real-time subtitles (live transcription)?](#transcription)
   - [How do I turn on subtitle translation?](#translation)
-  - [How do I set up DeepL or LLM translation?](#translation-deepl-llm)
+  - [How do I set up DeepL translation?](#translation-deepl)
   - [How do I connect my own translation API?](#translation-custom-api)
   - [Is there a free public translation service I can use without hosting one?](#free-translation)
 - **🎞 Playback & Picture**
@@ -35,11 +35,6 @@ Answers to common questions about nanoTV features.
   - [Live streams keep stuttering — what can I tune?](#live-stutter)
   - [Should I turn on 1080i 50p deinterlacing?](#deinterlace)
   - [How does the immersive channel preview work on Apple TV?](#tv-preview)
-- **✨ AI Assistant**
-  - [How do I enable, configure and switch off the AI assistant?](#agent-setup)
-  - [Are there free models for the AI assistant? How do I set up NVIDIA NIM or Cloudflare?](#agent-free-model-providers)
-  - [What can and can't the assistant do? Does it read my data?](#agent-scope)
-  - [Does the assistant remember what I tell it? How do I manage that?](#agent-memory)
 - **☁️ Pro, Sync & Support**
   - [What is the difference between Pro and free, and how do I buy it?](#pro-version)
   - [What does iCloud sync cover?](#icloud-sync)
@@ -103,8 +98,6 @@ Yes — that is what Quick Play is for:
 Paste a stream address and it plays. You can set a User-Agent and Referer for that one address.
 Local files and WebDAV work too. Quick Play keeps its own history, separate from Recently Played,
 and any entry in that history can be saved as a subscription in one tap.
-You can also hand an address to the assistant and let it play the stream and manage these entries
-(local files and WebDAV excepted).
 To add **several** bare links at once, choose "Text import" when adding a subscription and paste one address per line.
 
 <a id="external-playback"></a>
@@ -220,15 +213,13 @@ Program reminders need iOS 18 or later, or macOS. tvOS is not supported.
 - Get notified: reminders fire 5 minutes before air time by default, and the lead time is on the same settings page. Tap the notification and nanoTV opens and starts that channel.
 - Cancel: remove reminders under Settings → Program Guide → Manage Program Reminders, or choose Remove Reminder from the cell's menu.
 
-You can also ask the assistant to look up a program and then add, list or cancel reminders — but the master switch and the system notification permission are still yours to grant.
-
 ---
 
 ## 💬 Subtitles & Translation
 
 <a id="transcription"></a><a id="real-time-subtitles"></a>
 
-### How do I turn on live transcription (AI subtitles)?
+### How do I turn on real-time subtitles (live transcription)?
 
 Choose a language model first under Settings → Subtitles / Transcription (English, Mandarin, Japanese).
 The English model is built in; the Mandarin and Japanese models download once and work offline afterwards.
@@ -242,28 +233,26 @@ Opening the playback controls differs by platform: swipe down on tvOS, tap the m
 ### How do I turn on subtitle translation?
 
 Pick a translation service under Settings → Translation Services; it reads "Service available" once verification passes. Your options:
-Google, Microsoft, DeepL, any OpenAI-compatible large language model, a custom service you host yourself,
+Google, Microsoft, DeepL, Tencent, Baidu, a custom service you host yourself,
 and Apple's on-device translation (macOS and iOS/iPadOS only — not tvOS).
 A one-time disclaimer appears the first time; you have to accept it before you can configure anything.
 During playback, tap Subtitles at the bottom to set the source and target language.
-For DeepL and LLM settings see "How do I set up DeepL or LLM translation?"; for your own service see "How do I connect my own translation API?".
-The two paths are independent: AI live subtitles translate the transcription, while subtitle tracks translate the subtitles carried by the stream.
+For DeepL settings see "How do I set up DeepL translation?"; for your own service see "How do I connect my own translation API?".
+The two paths are independent: Live Caption translates the transcription, while subtitle tracks translate the subtitles carried by the stream.
 The source language has to match what is actually spoken, or the output will be gibberish.
 
-<a id="translation-deepl-llm"></a><a id="deepl-llm"></a>
+<a id="translation-deepl"></a><a id="deepl-llm"></a><a id="translation-deepl-llm"></a>
 
-### How do I set up DeepL or LLM translation?
+### How do I set up DeepL translation?
 
-Both live under Settings → Translation Services. Fill in the fields, tap Verify, and wait for "Service available".
+Choose DeepL under Settings → Translation Services, fill in the fields, tap Verify, and wait for "Service available".
 
-- DeepL: your own API key and endpoint (the free and Pro endpoints differ — use the one that matches your key).
-- LLM: endpoint, API key and model name. Anything that speaks the OpenAI API will do.
+- Enter your own API key and endpoint (the free and Pro endpoints differ — use the one that matches your key).
+- DeepL-compatible services such as DeepLX work too.
 
 The key is yours; nanoTV neither supplies nor shares one. Credentials live in the device keychain and are not synced through iCloud.
-Which to choose: an LLM reads more naturally on conversational material, but it is a remote call, so latency depends on your network and the model.
-DeepL strikes a balance between quality and speed. For the lowest latency use Apple's on-device translation (macOS / iOS),
+Which to choose: DeepL strikes a balance between quality and speed. For the lowest latency use Apple's on-device translation (macOS / iOS),
 or run your own service on the local network.
-Note: this sets the model used for **translation**. The assistant has its own separate model setting, and the two do not affect each other.
 
 <a id="translation-custom-api"></a><a id="custom-translation"></a>
 
@@ -359,103 +348,6 @@ A preview opens a real stream connection. If your provider caps concurrent conne
 
 ---
 
-## ✨ AI Assistant
-
-<a id="agent-setup"></a>
-
-### How do I enable, configure and switch off the AI assistant?
-
-The assistant is off by default. Enabling it takes two steps, in this order — enable the assistant first, then configure the model, because the whole model section stays greyed out until the switch is on:
-
-- iOS: Settings → Experimental Features → AI Assistant;
-- macOS: Settings (⌘,) → the Assistant tab at the top.
-
-1. Turn on "Enable AI Assistant". A short explanation appears the first time; it is only really on once you tap "Agree and enable".
-2. Configure a model: pick a provider — OpenAI, xAI, DeepSeek, Kimi (China or international), Google Gemini,
-   NVIDIA NIM, Cloudflare Workers AI. For anything else choose Custom API and enter any OpenAI-compatible endpoint.
-   Then add your API key; the model name can be typed by hand or picked after tapping "Fetch model list".
-   For free options and how to sign up with NVIDIA or Cloudflare, see "Are there free models for the AI assistant?".
-3. Tap "Test connection". **The assistant does not work until this passes** — it is the step people miss most often.
-   Changing the provider, Account ID, endpoint, key or model name revokes the "Verified" state, so test again.
-
-The API key is one you obtain from the provider yourself; nanoTV neither supplies it nor pays for it. It is stored in the device keychain
-and is not synced through iCloud. If you already configured a key for the same provider under subtitle translation, the assistant borrows
-that one to start with (the screen says so); entering a key here switches it to the assistant's own, and the two are independent from then on.
-Where to open the assistant once it is set up: on iOS the sparkle (✦) button at the top right of the home screen; on macOS click AI Assistant
-in the sidebar, which opens its own window.
-To switch it off, turn "Enable AI Assistant" back off and it stops immediately. Your configuration and key are kept, so re-enabling needs no
-retyping and shows no second explanation — only "Reset to defaults" clears the switch, the agreement, the verified state and the key together.
-
-<a id="agent-free-model-providers"></a>
-
-### Are there free models for the AI assistant? How do I set up NVIDIA NIM or Cloudflare?
-
-There are. NVIDIA NIM and Cloudflare Workers AI are both worth trying first — each has a free entry point and a choice of models.
-Quotas, available models and limits are whatever the provider's own page currently says.
-
-- NVIDIA NIM: sign up or sign in at https://build.nvidia.com , open a model page and click "Get API Key", then copy the key
-  (it usually starts with nvapi-). Back in Settings → AI Assistant, choose NVIDIA NIM as the provider, paste the key, and either keep
-  the default model `nvidia/nemotron-3-super-120b-a12b` or fetch the model list and pick another. NVIDIA's hosted API includes a free
-  allowance for prototyping; your account page is the authority on what is left.
-- Cloudflare Workers AI: sign up or sign in, then open
-  https://dash.cloudflare.com/?to=/:account/ai/workers-ai , click "Use REST API", copy the Account ID and create a Workers AI API token.
-  Back in the assistant settings, choose Cloudflare Workers AI and fill in both values; the default model `@cf/nvidia/nemotron-3-120b-a12b`
-  is a fine starting point. The free plan includes 10,000 Neurons per day, reset at 00:00 UTC; a few models require a paid plan.
-
-Always finish by tapping "Test connection" — the assistant is unavailable until it passes. What you configure here is the assistant's own
-model, independent of the DeepL / LLM settings used for subtitle translation. Never share an API key or token.
-
-<a id="agent-scope"></a>
-
-### What can and can't the assistant do? Does it read my data?
-
-It can: list subscriptions, search channels, look up the guide, start and stop playback; add, edit, refresh and delete subscriptions;
-manage favorites, recently played and channel tags; play a stream address you give it and manage those Quick Play entries
-(including saving them as subscriptions); and answer questions about using nanoTV.
-For four actions — deleting a subscription, deleting a tag, clearing Quick Play history and refreshing every subscription — it asks first and waits for your answer.
-Adding a subscription is subject to the free-tier limit like everything else: at the limit the assistant cannot add one either. That restriction is in the code.
-It cannot: reach anything outside nanoTV. It does not search the web, read your files or change system settings;
-it also leaves local-file and WebDAV Quick Play alone, since those need you to grant access in the panel yourself.
-This boundary is enforced in code: the assistant can only call registered tools, and anything outside that registry is refused.
-
-Where your data goes — the question people ask most, answered plainly rather than reassuringly:
-
-- The assistant **does not** read other files on your device, **does not** browse the web on its own, and does not change system settings.
-  Everything it reads is nanoTV's own data: subscriptions, channels, guide data, favorites, tags and playback state.
-- But it is a large language model at heart. Your questions, plus whatever nanoTV data is needed to answer them (channel names,
-  subscription names and the like), are sent to **the provider you configured yourself** in settings.
-  So do not type anything private into the conversation. Which provider, and whether anything is sent at all, follows your configuration and the master switch.
-- These never enter the model's context: API keys (kept in the device keychain, and not synced through iCloud),
-  subscription passwords, and the full addresses in Quick Play history (which often carry an account or auth token).
-- What the assistant remembers (see "Does the assistant remember what I tell it?") is **persistent**: it is sent along with every
-  question from then on, not just once. That is why addresses and credentials cannot go into memory either — the code blocks it, rather than trusting the assistant to behave.
-- It does not upload your media either: transcription runs on the device and no audio leaves it.
-
-<a id="agent-memory"></a>
-
-### Does the assistant remember what I tell it? How do I manage that?
-
-It does, but only the kind of thing you ask it to remember, and it is stored **on this device only** — not in iCloud, and not across devices.
-
-How to make it remember: just say so — "remember that when I say play badminton, play Hub Sports from Gary Club",
-or "remember to keep your answers short". A long-term note like that comes along automatically in every later conversation, so you never repeat it.
-The assistant also notes a preference on its own when you mention it repeatedly; it tells you at the time what it wrote down,
-and that kind **expires after ninety days** unless you explicitly say "remember" to make it permanent.
-If you would rather it never did that, turn off "Allow the assistant to remember on its own" under Settings → Features → AI Assistant;
-the notes you asked for out loud are unaffected.
-
-How to manage it: the "⋯" menu in the assistant window → Memory shows everything it holds, who wrote each note and when it expires.
-You can delete them one at a time or clear the lot. Saying "forget that" in the conversation works too.
-It holds ten notes at most — when full, the assistant reads out what it already has and asks which one to replace rather than dropping one itself.
-
-Two things you have to know:
-
-- Memory is sent to your configured model provider with every question. Do not put anything private in it.
-- Addresses, accounts, passwords and tokens **cannot** be written to it: the code blocks that, so the assistant could not store them if it tried.
-  To check a subscription password, open the Edit Subscription panel.
-
----
-
 ## ☁️ Pro, Sync & Support
 
 <a id="pro-version"></a>
@@ -466,7 +358,7 @@ Pro and free differ in exactly three ways; everything else is identical in both:
 
 - Subscriptions: free allows 1 subscription, Pro is unlimited;
 - iCloud sync: only Pro syncs subscriptions and settings — free does not sync;
-- AI subtitles (live transcription): free runs up to 3 minutes at a time, Pro has no time limit.
+- Real-time subtitles (live transcription): free runs up to 3 minutes at a time, Pro has no time limit.
 
 Buying it, and how long it lasts:
 
@@ -501,8 +393,6 @@ Three channels. For problem reports **Telegram is best** — new builds are anno
 
 When reporting a playback problem, please include the subscription type (M3U / Xtream / Stalker), the channel name and what
 exactly you saw. The version and build number help too, and they make the cause much faster to pin down.
-
-The assistant cannot send an email or a message on your behalf — it can only give you the address for you to use yourself.
 
 ---
 
