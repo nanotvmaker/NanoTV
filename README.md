@@ -14,13 +14,24 @@
   </a>
 </p>
 
-**nanoTV** is a feature-rich, high-performance media player for **Mac, Apple TV, iPhone, and iPad**. Live TV, your own library and movies & series in one place with **Emby** and **Xtream VOD**, **split-screen live TV**, **catch-up TV**, **4K Blu-ray ISO** playback, **Dolby Vision**, **surround sound output** on Apple TV, **spatial audio with head tracking** on headphones, a **full-screen home** on Apple TV, **gesture control for VOD** on iPhone and iPad, cross-subscription channel tags, program reminders, real-time subtitles in English, Chinese and Japanese, multi-engine translation, 50p deinterlacing for live sports, and 4K/8K hardware-accelerated playback.
+**nanoTV** is a feature-rich, high-performance media player for **Mac, Apple TV, iPhone, and iPad**. Live TV, your own library and movies & series in one place with **Emby** and **Xtream VOD**, **split-screen live TV**, **catch-up TV**, **4K Blu-ray ISO** playback, **Dolby Vision**, **surround sound output** on Apple TV, **spatial audio with head tracking** on headphones, **sports tracking** for your teams with kickoff alerts, **listening to other apps** while watching live TV on iPhone and iPad, a **full-screen home** on Apple TV, **gesture control for VOD** on iPhone and iPad, cross-subscription channel tags, program reminders, real-time subtitles in English, Chinese and Japanese, multi-engine translation, 50p deinterlacing for live sports, and 4K/8K hardware-accelerated playback.
 
 🌐 **Website**: [nanotv.app](https://nanotv.app)
 
 ---
 
 ## ✨ Features
+
+### ⚽️ Sports Tracking *(Experimental)*
+
+- **Follow what you love**: Teams, players and competitions across Europe's top five football leagues, the Champions League, the Europa League, the NBA, F1, tennis and more. nanoTV finds their matches in your subscriptions and program guides.
+- **Followed Matches**: Upcoming and live matches on the home screen, with the best channel picked automatically and the next one tried if playback fails.
+- **Kickoff alerts** *(iPhone, iPad, Mac)*: Tap the notification to go straight to the live channel. See some fixtures up to 10 days ahead, and sync your follow list via iCloud (Pro).
+
+### 🎧 Listen to Other Apps *(iPhone, iPad)*
+
+- **Watch and listen**: Keep the match playing in nanoTV while listening to commentary in another app — choose **Mix** or **Duck Others** in *Settings → Playback → Sound*.
+- **nanoTV Volume**: Turn the original audio down or mute it on its own from the player.
 
 ### 📺 Full-Screen Home *(Apple TV)*
 
@@ -82,7 +93,7 @@ Your categories, your rules — subscription groups no longer decide how you bro
 - **Real-time Subtitles**: Live transcription for **English, Chinese (Mandarin) and Japanese**, with real-time translation into your language. Subtitle size adapts to the player window, with a frosted-glass or feathered background for clean, readable text.
 - **Subtitle Transcript** *(iPhone, iPad, Apple TV)*: Real-time subtitles become a timed transcript you can read back, with the original and translation side by side.
 - **ASS Styled Subtitles**: ASS subtitles keep their styling and effects.
-- **Multi-engine Translation**: Choose the engine that fits you — **Apple on-device translation** (macOS and iOS), **DeepL**, **Google**, **Microsoft**, **Tencent**, **Baidu**, or your own self-hosted API.
+- **Multi-engine Translation**: Choose the engine that fits you — **Apple on-device translation** (macOS and iOS), **DeepL**, **Google**, **Microsoft**, **Tencent**, **Baidu**, **Gemini**, **DeepSeek**, **Alibaba Cloud Model Studio**, or your own self-hosted API.
 
 ### 🎞 Playback Engine
 - **Catch-up & Playback Speed**: Catch-up (Catchup) for live channels, multicast sources included, and playback speed control for on-demand content.
@@ -123,16 +134,56 @@ Your categories, your rules — subscription groups no longer decide how you bro
 
 | Platform | Version | Link |
 |----------|---------|------|
-| **macOS** (Stable) | 1.3.30 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
-| **iOS / iPadOS** (Stable) | 1.2.51 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
-| **tvOS** (Stable) | 1.2.51 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **macOS** (Stable) | 1.3.31 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **iOS / iPadOS** (Stable) | 1.2.52 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
+| **tvOS** (Stable) | 1.2.52 | [Download on App Store](https://apps.apple.com/us/app/nanotv/id6754768796) |
 | **TestFlight** (Beta) | — | Temporarily unavailable |
 
 ---
 
 ## 📝 Release Notes
 
-### Latest Release: iOS v1.2.51 · tvOS v1.2.51 · macOS v1.3.30
+### Latest Release: iOS v1.2.52 · tvOS v1.2.52 · macOS v1.3.31
+
+<p align="center">
+  <img src="images/release-1208-poster-en.jpg" alt="nanoTV new release — home team playing, see you on the home screen. nanoTV now supports sports tracking" width="360">
+</p>
+
+#### 🚀 Home Team Playing? See You on the Home Screen
+
+Follow your teams and their matches show up on the home screen. And on iPhone and iPad, listen to the commentary you like while you watch.
+
+#### ⚽️ Sports Tracking *(Experimental)*
+
+Follow Europe's top five football leagues, the Champions League, the Europa League, the NBA, F1, tennis and more. Pick your teams, players or competitions, and nanoTV finds their matches in your subscriptions and program guides.
+
+- 🏟 **Followed Matches** on the home screen shows upcoming and live matches together — tap to watch once they start.
+- 📺 When several channels carry a match, one you watch often, a favorite or a higher-quality channel is picked first. If playback fails, the next channel is tried automatically.
+- 🔔 **Kickoff alerts** *(iPhone, iPad, Mac)*: light up the bell in your follow list and allow notifications; tap the alert before kickoff to go straight to the live channel.
+- 📅 See some fixtures up to 10 days ahead; channels are linked automatically as program guides update.
+- 🔁 Replays are hidden by default — turn on **Show Replays on Home** to see them. With iCloud sync (Pro), your follow list syncs across devices.
+
+> 💡 To turn it on, go to *Settings → Experimental* on iPhone, iPad and Apple TV, or *Settings → General → Experimental* on Mac, and turn on **Sports Tracking**. It is off by default.
+
+#### 🎧 iPhone & iPad: Listen to Other Apps While Watching Live TV
+
+Watch the match in nanoTV while listening to your favorite commentary in another app. Go to *Settings → Playback → Sound → Sound With Other Apps* and choose **Mix** or **Duck Others**. **nanoTV Volume** in the player turns the match audio down or mutes it on its own.
+
+#### 💬 Real-time Subtitles & Translation
+
+- Live English subtitles read more like complete sentences, with fewer breaks and repeated words. Names, teams and terms in sports and news translate more accurately.
+- New **Show With Translation** option (on by default), so fewer translated lines go missing when translation is slow.
+- New **Gemini** and **Alibaba Cloud Model Studio** APIs, improved **DeepSeek** translation, and Romanian as a new translation language.
+
+#### ✨ Other Improvements
+
+- Less stutter entering and leaving Picture in Picture.
+- Fixed picture stutter when adjusting nanoTV Volume in mix mode, with smoother volume changes.
+- Refined dark and tinted app icons on iPhone and iPad, and fixed some cached channel logos displaying incorrectly.
+
+---
+
+### iOS v1.2.51 · tvOS v1.2.51 · macOS v1.3.30 — Big Screens Deserve Full Screen
 
 <p align="center">
   <img src="images/release-1129-poster-en.jpg" alt="nanoTV new release — big screens deserve full screen, the full-screen Apple TV home" width="360">
@@ -181,11 +232,10 @@ In full-screen Xtream / Emby VOD playback you can now control playback with gest
 
 ---
 
-### iOS v1.2.50 · tvOS v1.2.50 · macOS v1.3.29 — The Show Starts Sooner
+<details>
+<summary>📋 Previous Releases</summary>
 
-<p align="center">
-  <img src="images/release-1115-poster-en.jpg" alt="nanoTV — the show starts sooner, a better experience in every detail" width="360">
-</p>
+### iOS v1.2.50 · tvOS v1.2.50 · macOS v1.3.29 — The Show Starts Sooner
 
 #### 🚀 The Show Starts Sooner
 
@@ -199,9 +249,6 @@ A better experience in every detail.
 - 📅 **Subscription expiry dates** — the Xtream and Stalker subscription list now shows when each subscription expires.
 
 ---
-
-<details>
-<summary>📋 Previous Releases</summary>
 
 ### iOS v1.2.49 · tvOS v1.2.49 — All-New Home
 

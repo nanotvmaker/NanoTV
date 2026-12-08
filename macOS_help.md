@@ -15,6 +15,18 @@ Welcome to nanoTV for macOS. This guide covers everything from adding your first
 
 ---
 
+## ⚽️ Sports Tracking *(Experimental)*
+
+- **Turn it on**: Go to **Settings → General → Experimental** and turn on **Sports Tracking**. It is off by default.
+- **What you can follow**: Teams, players and competitions in Europe's top five football leagues, the Champions League, the Europa League, the NBA, F1, tennis and more. nanoTV finds their matches in your subscriptions and program guides.
+- **Followed Matches**: Upcoming and live matches appear together on the home screen. Click a match once it starts to watch.
+- **Channel choice**: When several channels carry a match, one you watch often, a favorite or a higher-quality channel is picked first. If playback fails, the next channel is tried automatically.
+- **Kickoff alerts**: Light up the bell in your follow list and allow notifications. Click the alert before kickoff to go straight to the live channel.
+- **Schedules**: See some fixtures up to 10 days ahead. Channels are linked automatically as program guides update.
+- **Replays & sync**: Replays are hidden by default — turn on **Show Replays on Home** to see them. With iCloud sync (Pro), your follow list syncs across devices.
+
+---
+
 ## 🖥 Home & Player
 
 - **Home**: A spacious program picture with a soft glow, with Continue Watching, favorites and tags clearly laid out. Hover over a card to preview it, and use the keyboard to move around, pick and play.
@@ -29,7 +41,7 @@ Welcome to nanoTV for macOS. This guide covers everything from adding your first
 - **Initialize the model**: Go to **Settings → Subtitles** and click **Initialize Model**. The first run takes about 1–2 minutes for loading and GPU compilation.
 - **Enable real-time subtitles**: Toggle **Start Real-time Subtitles** after initialization. During playback, press <kbd>⌃T</kbd> or click the subtitle button at the bottom of the screen.
 - **Languages**: Live transcription supports **English**, **Chinese (Mandarin)** and **Japanese**.
-- **Translation service**: Choose **Apple on-device translation**, **DeepL**, **Google**, **Microsoft**, **Tencent** or **Baidu** in **Settings → Subtitles & Translation**. A free public service and self-hosted APIs are also supported — see the [FAQ](FAQ.md).
+- **Translation service**: Choose **Apple on-device translation**, **DeepL**, **Google**, **Microsoft**, **Tencent**, **Baidu**, **Gemini**, **DeepSeek** or **Alibaba Cloud Model Studio** in **Settings → Subtitles & Translation**. A free public service and self-hosted APIs are also supported — see the [FAQ](FAQ.md).
 - **Subtitle look**: Pick a frosted-glass or feathered (dark cloud) background, and let the font size adapt automatically to the player window — helpful on large 4K displays.
 - **EPG auto-translation**: Enable **EPG Translation** in **Settings → EPG** to auto-translate English program guides to Chinese.
 
